@@ -1,0 +1,2 @@
+This project demonstrates how to control a hoverboard motor using a ZS-X11H motor driver, an Arduino Uno, and a Jetson Nano. The Jetson Nano sends PWM commands via serial to the Arduino, which then drives the motor. The motor can be controlled in real-time using the keyboard, allowing forward, backward, and stop commands.
+It is ideal for robotics projects, motor testing, or small autonomous vehicle prototypes.
